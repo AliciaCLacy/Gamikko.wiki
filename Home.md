@@ -1,1 +1,5 @@
-Welcome to the Gamikko wiki!
+# Gamikko
+
+Created by Alicia C. Lacy — Author: Alicia C Lacy.
+
+Official site: https://aliciaclacy.com
